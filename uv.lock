@@ -1252,7 +1252,7 @@ wheels = [
 
 [[package]]
 name = "fiftyone"
-version = "1.13.0"
+version = "1.17.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -1286,6 +1286,7 @@ dependencies = [
     { name = "pillow" },
     { name = "plotly" },
     { name = "pprintpp" },
+    { name = "protobuf" },
     { name = "psutil" },
     { name = "pydash" },
     { name = "pymongo" },
@@ -1311,14 +1312,14 @@ dependencies = [
     { name = "voxel51-eta" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c3/09/6124c4fc7555252a094a7d3235353a277c6b2b2be2ec96cdf5673c31fa73/fiftyone-1.13.0.tar.gz", hash = "sha256:a62007ec7abce41fec71d6e077cf936afac0cdf0a3e8503021e682b31ff90682", size = 11634132, upload-time = "2026-02-12T23:06:55.945Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/79/3d/a6adc7a808094882e603ab4d3235055fae951fcaf9bd2445c5513a29b0c5/fiftyone-1.17.0.tar.gz", hash = "sha256:ffc47ea388e887f8d7ffd20988bd112baf787166d430a43c2e60630cd87d75ed", size = 17569855, upload-time = "2026-06-09T00:01:14.9Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3b/51/790457e9f03c385457a68ea474536dc109521830f3764f86c7af5ae64042/fiftyone-1.13.0-py3-none-any.whl", hash = "sha256:388a0209e496a82d742357b281bdf49b74fe64f1afa7201db39b6d647ebef153", size = 11771823, upload-time = "2026-02-12T23:06:53.236Z" },
+    { url = "https://files.pythonhosted.org/packages/56/ae/635982b362144ce9a762a6fa20b40b7f405d09155bdd426657d5260ae74b/fiftyone-1.17.0-py3-none-any.whl", hash = "sha256:aaad18c97b99f2faf2d923d6f32f6f4273bdb9b3b30b32d938590af65827d1c4", size = 17789496, upload-time = "2026-06-09T00:01:12.285Z" },
 ]
 
 [[package]]
 name = "fiftyone-brain"
-version = "0.21.6"
+version = "0.22.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
@@ -1328,9 +1329,9 @@ dependencies = [
     { name = "scipy", version = "1.15.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a7/7b/9abe6803b0efe3bf9a9acba1afab43a45784fe6d38e63e5b109b85e1c3ed/fiftyone_brain-0.21.6.tar.gz", hash = "sha256:199bd7469d3f1a5ae08a7a3f8f27a1081fecd5f9f07895d816fd91b1a79d52ee", size = 108774, upload-time = "2026-05-01T14:47:11.819Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5c/f9/e2bfc6a5b4ff06b99fdac8ee5261a0b598a07d4dcd43aabc127f4e7df3de/fiftyone_brain-0.22.0.tar.gz", hash = "sha256:85dfb275ff39d17673435c6521fc4f6bddda1b718021fc1bfaf3601d4e7b0e26", size = 108758, upload-time = "2026-06-03T20:37:02.244Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/1d/2b6993dad575561666921e6dd0d07916d24561dfa7d01377877f16f3d1b1/fiftyone_brain-0.21.6-py3-none-any.whl", hash = "sha256:a25dbcbf313e679cd1975522f485db0820625ec3dcd690ab70a8f5aa6ae9d55b", size = 112869, upload-time = "2026-05-01T14:47:10.276Z" },
+    { url = "https://files.pythonhosted.org/packages/3e/75/82c9277b0ec4dee835a47c50dc803163f1e1ab16d5a42e6a3427b753b891/fiftyone_brain-0.22.0-py3-none-any.whl", hash = "sha256:cac218d4630b80c5f7df07ed9ce822973554f002e1f6850c9d991e4727ac9bab", size = 112868, upload-time = "2026-06-03T20:37:00.717Z" },
 ]
 
 [[package]]
@@ -2904,6 +2905,21 @@ wheels = [
 ]
 
 [[package]]
+name = "protobuf"
+version = "6.33.6"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/66/70/e908e9c5e52ef7c3a6c7902c9dfbb34c7e29c25d2f81ade3856445fd5c94/protobuf-6.33.6.tar.gz", hash = "sha256:a6768d25248312c297558af96a9f9c929e8c4cee0659cb07e780731095f38135", size = 444531, upload-time = "2026-03-18T19:05:00.988Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fc/9f/2f509339e89cfa6f6a4c4ff50438db9ca488dec341f7e454adad60150b00/protobuf-6.33.6-cp310-abi3-win32.whl", hash = "sha256:7d29d9b65f8afef196f8334e80d6bc1d5d4adedb449971fefd3723824e6e77d3", size = 425739, upload-time = "2026-03-18T19:04:48.373Z" },
+    { url = "https://files.pythonhosted.org/packages/76/5d/683efcd4798e0030c1bab27374fd13a89f7c2515fb1f3123efdfaa5eab57/protobuf-6.33.6-cp310-abi3-win_amd64.whl", hash = "sha256:0cd27b587afca21b7cfa59a74dcbd48a50f0a6400cfb59391340ad729d91d326", size = 437089, upload-time = "2026-03-18T19:04:50.381Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/01/a3c3ed5cd186f39e7880f8303cc51385a198a81469d53d0fdecf1f64d929/protobuf-6.33.6-cp39-abi3-macosx_10_9_universal2.whl", hash = "sha256:9720e6961b251bde64edfdab7d500725a2af5280f3f4c87e57c0208376aa8c3a", size = 427737, upload-time = "2026-03-18T19:04:51.866Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/90/b3c01fdec7d2f627b3a6884243ba328c1217ed2d978def5c12dc50d328a3/protobuf-6.33.6-cp39-abi3-manylinux2014_aarch64.whl", hash = "sha256:e2afbae9b8e1825e3529f88d514754e094278bb95eadc0e199751cdd9a2e82a2", size = 324610, upload-time = "2026-03-18T19:04:53.096Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/ca/25afc144934014700c52e05103c2421997482d561f3101ff352e1292fb81/protobuf-6.33.6-cp39-abi3-manylinux2014_s390x.whl", hash = "sha256:c96c37eec15086b79762ed265d59ab204dabc53056e3443e702d2681f4b39ce3", size = 339381, upload-time = "2026-03-18T19:04:54.616Z" },
+    { url = "https://files.pythonhosted.org/packages/16/92/d1e32e3e0d894fe00b15ce28ad4944ab692713f2e7f0a99787405e43533a/protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl", hash = "sha256:e9db7e292e0ab79dd108d7f1a94fe31601ce1ee3f7b79e0692043423020b0593", size = 323436, upload-time = "2026-03-18T19:04:55.768Z" },
+    { url = "https://files.pythonhosted.org/packages/c4/72/02445137af02769918a93807b2b7890047c32bfb9f90371cbc12688819eb/protobuf-6.33.6-py3-none-any.whl", hash = "sha256:77179e006c476e69bf8e8ce866640091ec42e1beb80b213c3900006ecfba6901", size = 170656, upload-time = "2026-03-18T19:04:59.826Z" },
+]
+
+[[package]]
 name = "psutil"
 version = "7.2.2"
 source = { registry = "https://pypi.org/simple" }
@@ -4246,20 +4262,20 @@ wheels = [
 
 [[package]]
 name = "starlette"
-version = "1.3.1"
+version = "0.52.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/eb/e3/7c1dc7381d9f8ab7d854328ebfa884e62cb3f3d8549ddfd37c7814f42afa/starlette-1.3.1.tar.gz", hash = "sha256:05d0213193f2fbaae60e2ecb593b4add4262ad4e46536b54abe36f11a71724e0", size = 2703240, upload-time = "2026-06-12T09:23:11.602Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c4/68/79977123bb7be889ad680d79a40f339082c1978b5cfcf62c2d8d196873ac/starlette-0.52.1.tar.gz", hash = "sha256:834edd1b0a23167694292e94f597773bc3f89f362be6effee198165a35d62933", size = 2653702, upload-time = "2026-01-18T13:34:11.062Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ec/bb/2799cc2ede3ed41131f8975621e7213dfc7ef4acbbaadfa440f32500c370/starlette-1.3.1-py3-none-any.whl", hash = "sha256:c7372aae11c3c3f26a42df7bd626cec2f47d03483d261d369516a615a53714c6", size = 73632, upload-time = "2026-06-12T09:23:10.017Z" },
+    { url = "https://files.pythonhosted.org/packages/81/0d/13d1d239a25cbfb19e740db83143e95c772a1fe10202dda4b76792b114dd/starlette-0.52.1-py3-none-any.whl", hash = "sha256:0029d43eb3d273bc4f83a08720b4912ea4b071087a3b48db01b7c839f7954d74", size = 74272, upload-time = "2026-01-18T13:34:09.188Z" },
 ]
 
 [[package]]
 name = "strawberry-graphql"
-version = "0.327.2"
+version = "0.316.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cross-web" },
@@ -4268,9 +4284,9 @@ dependencies = [
     { name = "python-dateutil" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5e/bc/46565ecb8b814f41beaa8428dad5c9b4a6e21d78caea2936e03a579d8d6d/strawberry_graphql-0.327.2.tar.gz", hash = "sha256:ea9ce282d7407939650d6db252c85f100ccfcc608e5a8a4233ab77df24da52a2", size = 243537, upload-time = "2026-09-03T06:43:41.719Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cf/09/f189fd3c70544322eeba0398ccaa980d17857894c0a66d447aa0b5704686/strawberry_graphql-0.316.0.tar.gz", hash = "sha256:bee5ce0e20d522325bd1ed2db186c812c03c2ea7db29f997b35e7d694649820c", size = 223985, upload-time = "2026-05-19T17:06:10.443Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/f9/5cd9c0d46c341f2006253b4c0bb14a7d7c9e142c5677c6b0a82a11f2133e/strawberry_graphql-0.327.2-py3-none-any.whl", hash = "sha256:fb058028319367032aeb91d8620222c581e85e9de2a2d69309579332632b8c4a", size = 347496, upload-time = "2026-09-03T06:43:40.436Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/dd/b2cf54803cbd0d37e3ce73c7274bdb144ba83743bc83351b5790eb2a5fad/strawberry_graphql-0.316.0-py3-none-any.whl", hash = "sha256:222e16fbbf953f5a1fa75f62bf9a8e95f274180f928f70bec459b566053aa2cb", size = 326530, upload-time = "2026-05-19T17:06:07.844Z" },
 ]
 
 [[package]]
@@ -4779,7 +4795,7 @@ wheels = [
 
 [[package]]
 name = "voxel51-eta"
-version = "0.15.5"
+version = "0.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argcomplete" },
@@ -4805,9 +4821,9 @@ dependencies = [
     { name = "tzlocal" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/03/d6/eb5f6cb39fd7b8a31f902740c7dd659ffd46d135516d383810695ad32a82/voxel51_eta-0.15.5.tar.gz", hash = "sha256:4ee4bfec6f4e0ebe8142bfb2ad32dd864130384a87b8665c664746378a454b0c", size = 907381, upload-time = "2026-04-08T17:59:25.032Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3d/9d/dca784714ae4c2cfa0a05cb9475d3d4203d73fe0b9a76d26ae27b04b8c82/voxel51_eta-0.16.0.tar.gz", hash = "sha256:b2d8e8b76215c6798c34712b656f37790197ae9953d80850851031cd2bdc1bd5", size = 907367, upload-time = "2026-06-03T20:26:32.316Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/ab/6afb55ced4cf7cba42b35a5569ed2016109dc3ffab3d8639d5ccf67e2052/voxel51_eta-0.15.5-py2.py3-none-any.whl", hash = "sha256:ce5c40e37b8ce3efd1b8996b41da0bbc0594ed42475ff184b33bf8f298534e08", size = 935884, upload-time = "2026-04-08T17:59:22.734Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/d0/fa153cbdbd0d35f1fbfe7eaddd1412fa4a58c192786dbf06a3a1687b5420/voxel51_eta-0.16.0-py2.py3-none-any.whl", hash = "sha256:07680b09763d048a2c57cc3194d5b502cec88ed1a42f82fb555dc1640177ed90", size = 935885, upload-time = "2026-06-03T20:26:30.052Z" },
 ]
 
 [[package]]
